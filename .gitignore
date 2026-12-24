@@ -1,0 +1,7 @@
+network.json
+**/secrets.h
+backup/
+.DS_Store
+
+*.pkg
+__pycache__/
